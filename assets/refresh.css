@@ -112,7 +112,7 @@ a:hover { color: var(--sb2-brand-dark); }
 
 /* ---------- Home: three service highlights ---------- */
 #slider-bottom { max-width: 1100px; width: auto !important; padding: 0 24px; }
-#header-main, #services, #post-and-client, #latest-testim, .columns, #welcome-box, #business_welcome { width: auto !important; }
+#header-main, #services, #post-and-client, #latest-testim, .columns, #welcome-box, #business_welcome, #recent-projects { width: auto !important; }
 #welcome-box, #business_welcome { width: 100% !important; }
 #services {
   width: auto; height: auto; padding: 48px 0 16px; margin: 0 !important;
@@ -162,7 +162,7 @@ a:hover { color: var(--sb2-brand-dark); }
 .lat-news-main h3 a:hover { color: var(--sb2-brand); }
 .lat-news-main p { margin: 0 !important; padding: 0 !important; width: auto !important; text-align: left !important; font: 400 15.5px/1.6 var(--sb2-sans) !important; color: var(--sb2-muted); }
 .lat-news-main a#read_more1 {
-  float: none; position: static; margin: 6px 0 0; justify-self: start;
+  float: none; position: static; margin: 2px 0 0; display: inline-block; padding: 4px 0; justify-self: start;
   font: 600 14px/1.4 var(--sb2-sans) !important; color: var(--sb2-brand); text-decoration: none; box-shadow: none !important;
 }
 .lat-news-main a#read_more1:hover { color: var(--sb2-brand-dark); text-decoration: underline; }
@@ -230,7 +230,7 @@ a:hover { color: var(--sb2-brand-dark); }
 .thesis_business_optins .form_outerr, .thesis_business_optins form { width: auto !important; }
 .thesis_business_optins input[type=text], .thesis_business_optins input[type=email], .thesis_business_optins .namer, .thesis_business_optins .emailr {
   width: 100% !important; max-width: 100% !important; border: 1px solid #d9d4cf !important; border-radius: var(--sb2-radius) !important;
-  padding: 11px 12px !important; font: 15px var(--sb2-sans) !important; background: #fff !important; box-shadow: none !important; height: auto !important;
+  padding: 11px 12px !important; font: 16px var(--sb2-sans) !important; background: #fff !important; box-shadow: none !important; height: auto !important;
 }
 .thesis_business_optins input[type=submit], .thesis_business_optins .submitr {
   width: 100% !important; border: 0 !important; border-radius: var(--sb2-radius) !important; cursor: pointer;
@@ -238,6 +238,9 @@ a:hover { color: var(--sb2-brand-dark); }
   font: 600 14px/1 var(--sb2-sans) !important; letter-spacing: .08em; text-transform: uppercase; box-shadow: none !important; height: auto !important;
 }
 .thesis_business_optins input[type=submit]:hover, .thesis_business_optins .submitr:hover { background: var(--sb2-brand-dark) !important; }
+
+/* Bigger tap area for the slider dots (28px) without changing how they look */
+.nav-dots span::before { content: ""; position: absolute; inset: -6px; }
 
 /* ==========================================================================
    Responsive layout
